@@ -5,3 +5,6 @@ __pycache__/
 *.db
 .pytest_cache/
 arena_backup/
+arena/.env.local
+arena/backend.zip
+arena/frontend/src.zip
